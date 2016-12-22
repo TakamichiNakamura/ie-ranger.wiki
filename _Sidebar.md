@@ -1,8 +1,8 @@
 * [ホーム](Home)
 
-* [アクティビティ図](アクティビティ図)
+* [アクティビティ図](Activity-Diagram)
 
-* [要求仕様](要求仕様)
+* [要求仕様](Requirement-Specification)
 
 #####外部サイト
 * [10分で試せるSwift](https://ics.media/entry/6439)
