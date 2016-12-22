@@ -1,5 +1,6 @@
 各班github一覧
 
+参考にしよう
 
 e155745/ieModeling2016-nkmlovers: 2016年度モデリングnkmlovers
 https://github.com/e155745/ieModeling2016-nkmlovers
