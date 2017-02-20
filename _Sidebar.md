@@ -5,7 +5,7 @@
 * [要求仕様](Requirement-Specification)
 
 #####ポスター
-*[Poster]ポスター
+* [Poster](ポスター)
 
 #####外部サイト
 * [他班のgithub](他班のgithub)
