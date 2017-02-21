@@ -6,6 +6,8 @@
 
 * [シーケンス図](Sequence-Diagram)
 
+* [クラス図](Class-Diagram)
+
 * [要求仕様](Requirement-Specification)
 
 #####ポスター
