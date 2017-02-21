@@ -4,6 +4,8 @@
 
 * [ユースケース図](Usecase-Diagram)
 
+* [シーケンス図](Sequence-Diagram)
+
 * [要求仕様](Requirement-Specification)
 
 #####ポスター
